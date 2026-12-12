@@ -1,0 +1,5 @@
+api.salhakar.com
+verification.salhakar.com
+www.salhakar.com
+wwwt.salhakar.com
+email.salhakar.com

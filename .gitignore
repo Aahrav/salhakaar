@@ -1,0 +1,29 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+**/_.pyc
+
+# IDE / Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Distribution
+dist/
+build/
+egg-info/
+
+# OS generated
+.DS_Store
+*.log
+
+# JWT tokens / secrets (never commit these)
+*.env
+tokens.txt
